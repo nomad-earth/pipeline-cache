@@ -9,7 +9,6 @@ on:
   # 2026-12-17：抓取已由公开仓 nomad-earth/rss-to-kindle 的 capture.yml 承担
   # （那边跑的是公开仓自己的代码）。这里只保留手动兜底入口。
   workflow_dispatch:
-  workflow_dispatch:
 
 permissions:
   contents: read
