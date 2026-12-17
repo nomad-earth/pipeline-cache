@@ -6,9 +6,9 @@ name: sync
 # provides free compute and a generic runner, so no source list or script is stored here.
 
 on:
-  schedule:
-    - cron: "17 */2 * * *"   # light pass, every 2h
-    - cron: "47 */8 * * *"   # full pass, every 8h (mode is decided by state, not by trigger)
+  # 2026-12-17：抓取已由公开仓 nomad-earth/rss-to-kindle 的 capture.yml 承担
+  # （那边跑的是公开仓自己的代码）。这里只保留手动兜底入口。
+  workflow_dispatch:
   workflow_dispatch:
 
 permissions:
