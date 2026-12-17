@@ -7,10 +7,9 @@ name: kindle-daily-deliver
 
 on:
   schedule:
-    # 每 30 分钟一个哨兵。gate 先做轻量预检（只读几个 KB 的状态文件），
-    # 当天已送达就直接 3 秒退出；未送达才真正 clone + 投递。
-    # GitHub 的 cron 是「尽力而为」，多哨兵保证总会撞上一个。
-    - cron: "3,33 * * * *"
+    # 2026-12-17：主力投递已迁到公开仓 nomad-earth/rss-to-kindle（跑公开仓代码）。
+    # 这里只留 09:03 一个兜底哨兵：那天 06–08 点没发出，才会轮到这条。
+    - cron: "3 9 * * *"
   workflow_dispatch:
     inputs:
       force:
